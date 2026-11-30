@@ -1,23 +1,15 @@
 {
-  "ts": "2026-11-30 04:16:10 UTC",
+  "ts": "2026-11-30 15:59:23 UTC",
   "target": "bore.pub:14445",
-  "status": "WARN",
+  "status": "FAIL",
   "results": {
     "DNS": {
       "ok": true,
       "data": "159.223.110.159"
     },
     "TCP": {
-      "ok": true,
-      "data": "72ms"
-    },
-    "ServerKey": {
       "ok": false,
-      "error": "no greeting from server"
-    },
-    "Login": {
-      "ok": true,
-      "data": "0x"
+      "error": "timed out"
     },
     "JAR": {
       "ok": true,

@@ -1,4 +1,3 @@
-Có. Tất cả `ok: true` với latency
 2026-09-20 11:16:52 UTC | OK | bore.pub:14445 | no_response | 
 2026-09-20 14:43:52 UTC | OK | bore.pub:14445 | no_response | ## Phân tích kết quả test bore.pub:14445
 
@@ -498,3 +497,4 @@ Không. Tất cả đều `ConnectionRefu
 2026-12-04 07:25:21 UTC | FAIL | bore.pub:14445 | no_response | AI_ERR:HTTP Error 500: Internal Server Error
 2026-12-04 16:14:53 UTC | FAIL | bore.pub:14445 | no_response | AI_ERR:HTTP Error 500: Internal Server Error
 2026-12-04 23:19:01 UTC | FAIL | bore.pub:14445 | no_response | AI_ERR:HTTP Error 500: Internal Server Error
+2026-12-05 04:30:28 UTC | FAIL | bore.pub:14445 | no_response | AI_ERR:HTTP Error 500: Internal Server Error

@@ -1,4 +1,3 @@
-Có. Tất cả `ok: true`, không có l
 2026-09-21 07:14:51 UTC | OK | bore.pub:14445 | no_response | ## Phân tích kết quả test
 
 ### 1. Server có đang chấp nhận kết nối không?
@@ -498,3 +497,4 @@ Không. Tất cả đều `ConnectionRefu
 2026-12-11 16:34:29 UTC | FAIL | bore.pub:14445 | no_response | AI_ERR:HTTP Error 500: Internal Server Error
 2026-12-12 08:24:29 UTC | FAIL | bore.pub:14445 | no_response | AI_ERR:HTTP Error 500: Internal Server Error
 2026-12-13 00:22:50 UTC | FAIL | bore.pub:14445 | no_response | AI_ERR:HTTP Error 500: Internal Server Error
+2026-12-13 13:41:10 UTC | FAIL | bore.pub:14445 | no_response | AI_ERR:HTTP Error 500: Internal Server Error

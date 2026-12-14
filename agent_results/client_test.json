@@ -1,15 +1,15 @@
 {
-  "ts": "2026-12-13 14:53:07 UTC",
+  "ts": "2026-12-14 05:29:06 UTC",
   "target": "bore.pub:14445",
   "status": "FAIL",
   "results": {
     "DNS": {
-      "ok": true,
-      "data": "159.223.110.159"
+      "ok": false,
+      "error": "[Errno -2] Name or service not known"
     },
     "TCP": {
       "ok": false,
-      "error": "timed out"
+      "error": "[Errno -2] Name or service not known"
     },
     "JAR": {
       "ok": true,

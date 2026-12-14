@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-13 13:41:10 UTC",
+  "ts": "2026-12-14 04:37:31 UTC",
   "target": "bore.pub:14445",
   "any_connected": false,
   "any_response": false,
@@ -9,35 +9,35 @@
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "Timeout",
+      "err": "[Errno -2] Name or service not known",
       "mode": ""
     },
     "login_cmd1": {
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "Timeout",
+      "err": "[Errno -2] Name or service not known",
       "mode": ""
     },
     "version_ff": {
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "Timeout",
+      "err": "[Errno -2] Name or service not known",
       "mode": ""
     },
     "empty_pkt": {
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "Timeout",
+      "err": "[Errno -2] Name or service not known",
       "mode": ""
     },
     "cmd_neg101": {
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "Timeout",
+      "err": "[Errno -2] Name or service not known",
       "mode": ""
     }
   },

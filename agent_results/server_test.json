@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31 22:18:03 UTC",
+  "ts": "2027-01-01 02:53:53 UTC",
   "target": "bore.pub:14445",
   "any_connected": false,
   "any_response": false,
@@ -9,35 +9,35 @@
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "ConnectionRefused",
+      "err": "Timeout",
       "mode": ""
     },
     "login_cmd1": {
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "ConnectionRefused",
+      "err": "Timeout",
       "mode": ""
     },
     "version_ff": {
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "ConnectionRefused",
+      "err": "Timeout",
       "mode": ""
     },
     "empty_pkt": {
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "ConnectionRefused",
+      "err": "Timeout",
       "mode": ""
     },
     "cmd_neg101": {
       "ok": false,
       "lat": 0,
       "rx": "",
-      "err": "ConnectionRefused",
+      "err": "Timeout",
       "mode": ""
     }
   },
